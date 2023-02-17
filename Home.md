@@ -1,1 +1,3 @@
-Welcome to the lighting-calculator wiki!
+At Modern.Place, we understand that lighting design is a crucial element in creating a comfortable and visually appealing space. Whether you're an interior designer, architect, or just someone looking to enhance the ambiance of your home or workspace, proper lighting is key. That's why we've created a range of Lighting Calculator Tools to help you make informed decisions about your lighting design.
+
+[Our lighting calculator tool](https://www.modern.place/led-lighting-calculator/) is designed to provide you with everything you need to create a perfectly balanced lighting design. From calculating the amount of light needed for a specific space to determining the ideal placement of light fixtures, our tools are easy to use and highly effective. By using our Lighting Calculator Tools, you can be sure that your lighting design will be both functional and aesthetically pleasing.
